@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "lib": ["ES2020"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist"
+  },
+  "include": [
+    "01-creational/*/ts/**/*.ts",
+    "02-structural/*/ts/**/*.ts",
+    "03-behavioral/*/ts/**/*.ts",
+    "04-advanced/*/ts/**/*.ts"
+  ]
+}
